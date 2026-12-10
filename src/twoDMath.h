@@ -6,9 +6,9 @@
 
 class twoDPt;
 
-extern	const double	piOTwo;
-extern	const double	twoPi;
-extern	const double	threePiOtwo;
+extern	const double	piOTwo;			// pi/2
+extern	const double	twoPi;			// 2pi
+extern	const double	threePiOtwo;	// 3pi/2
 
 extern	double	degToRad(double deg);
 extern	double	radToDeg(double rad);
