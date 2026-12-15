@@ -72,12 +72,23 @@ void twoDPt::setPtRec(double inX,double inY) {
 
 void twoDPt::setPtPolar(double inMag,double inRad) {
 
-	isPolar = true;
+	if (inMag<0) {
+		inMag = 0;
+	}
 	magX = inMag;
-	while(inRad>twoPi) {
-		inRad = inRad - twoPi;
+	if (inRad<0) {
+		inRad = -inRad;
+		while(inRad>twoPi) {
+			inRad = inRad - twoPi;
+		}
+		inRad = -inRad;
+	} else {
+		while(inRad>twoPi) {
+			inRad = inRad - twoPi;
+		}
 	}
 	radY = inRad;
+	isPolar = true;
 }
 
 

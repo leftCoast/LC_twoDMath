@@ -29,7 +29,6 @@ enum quadrant {
 };
 
 
-
 class twoDPt {
 
 	public:
